@@ -1,0 +1,207 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:"Yu Gothic","Meiryo",sans-serif;
+
+    background:#f5fbff;
+
+    color:#333;
+
+    line-height:1.8;
+
+}
+
+
+header{
+
+    background:linear-gradient(135deg,#4FC3F7,#81D4FA);
+
+    color:white;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+
+.hero h1{
+
+    font-size:48px;
+
+    margin-bottom:15px;
+
+}
+
+.hero h2{
+
+    font-size:26px;
+
+    margin-bottom:20px;
+
+    font-weight:normal;
+
+}
+
+.hero-text{
+
+    max-width:850px;
+
+    margin:0 auto;
+
+}
+
+
+nav{
+
+    margin-top:40px;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    justify-content:center;
+
+    list-style:none;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:bold;
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    background:white;
+
+    color:#0288D1;
+
+}
+
+
+main{
+
+    max-width:1100px;
+
+    margin:60px auto;
+
+    padding:20px;
+
+}
+
+
+
+.welcome{
+
+    background:white;
+
+    text-align:center;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+
+
+.profile-image{
+
+    width:320px;
+
+    border-radius:20px;
+
+    border:5px solid #4FC3F7;
+
+    margin-bottom:35px;
+
+}
+
+.welcome h2{
+
+    color:#0288D1;
+
+    margin-bottom:20px;
+
+}
+
+
+footer{
+
+    background:#0288D1;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:60px;
+
+}
+
+
+/* 
+   スマホ対応
+ */
+
+@media(max-width:768px){
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .hero h2{
+
+        font-size:22px;
+
+    }
+
+    nav ul{
+
+        flex-direction:column;
+
+        gap:12px;
+
+    }
+
+    .profile-image{
+
+        width:180px;
+
+    }
+
+    .welcome{
+
+        padding:25px;
+
+    }
+
+}

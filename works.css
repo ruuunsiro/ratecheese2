@@ -1,0 +1,202 @@
+*{
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body{
+
+    font-family: "Yu Gothic","Meiryo",sans-serif;
+
+    background: #F5FBFF;
+
+    color: #333;
+
+    line-height: 1.8;
+
+}
+
+
+header{
+
+    background: linear-gradient(135deg,#4FC3F7,#81D4FA);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+}
+
+header h1{
+
+    font-size: 42px;
+
+    margin-bottom: 20px;
+
+}
+
+nav ul{
+
+    display: flex;
+
+    justify-content: center;
+
+    list-style: none;
+
+}
+
+nav a{
+
+    text-decoration: none;
+
+    color: white;
+
+    padding: 10px 25px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    transition: .3s;
+
+}
+
+nav a:hover{
+
+    background: white;
+
+    color: #0288D1;
+
+}
+
+
+main{
+
+    max-width: 1200px;
+
+    margin: 50px auto;
+
+    padding: 20px;
+
+}
+
+.works h2{
+
+    text-align: center;
+
+    color: #0288D1;
+
+    margin-bottom: 40px;
+
+}
+
+
+.work-card{
+
+    display: flex;
+
+    gap: 40px;
+
+    align-items: flex-start;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.1);
+
+    transition: .3s;
+
+}
+
+.work-card:hover{
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 30px rgba(0,0,0,.15);
+
+}
+
+
+.work-image{
+
+    width: 420px;
+
+    border-radius: 15px;
+
+    border: 5px solid #4FC3F7;
+
+}
+
+
+.work-content{
+
+    flex: 1;
+
+}
+
+.work-content h3{
+
+    color: #0288D1;
+
+    margin-bottom: 25px;
+
+}
+
+.work-item{
+
+    margin-bottom: 20px;
+
+}
+
+.work-item h4{
+
+    color: #0288D1;
+
+    margin-bottom: 8px;
+
+}
+
+
+footer{
+
+    background: #0288D1;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 60px;
+
+}
+
+
+/* 
+    スマホ対応
+*/
+
+@media screen and (max-width:900px){
+
+    .work-card{
+
+        flex-direction: column;
+
+    }
+
+    .work-image{
+
+        width: 100%;
+
+    }
+
+}

@@ -1,0 +1,207 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:"Yu Gothic","Meiryo",sans-serif;
+
+    background:#F5FBFF;
+
+    color:#333;
+
+    line-height:1.8;
+
+}
+
+header{
+
+    background:linear-gradient(135deg,#4FC3F7,#81D4FA);
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+}
+
+header h1{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+
+nav ul{
+
+    display:flex;
+
+    justify-content:center;
+
+    list-style:none;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:10px 25px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+    font-weight:bold;
+
+}
+
+nav a:hover{
+
+    background:white;
+
+    color:#0288D1;
+
+}
+
+
+main{
+
+    max-width:1000px;
+
+    margin:50px auto;
+
+    padding:20px;
+
+}
+
+.pet{
+
+    text-align:center;
+
+}
+
+.pet h2{
+
+    color:#0288D1;
+
+    margin-bottom:30px;
+
+}
+
+.pet-image{
+
+    width:320px;
+
+    border-radius:20px;
+
+    border:5px solid #4FC3F7;
+
+    margin-bottom:35px;
+
+}
+
+.pet-sub-image{
+
+    width:260px;
+
+    margin:20px auto;
+
+    display:block;
+
+    border-radius:15px;
+
+}
+
+
+.pet-video{
+
+    width:100%;
+
+    max-width:450px;
+
+    margin-top:20px;
+
+    border-radius:15px;
+
+}
+
+
+.pet-card{
+
+    background:white;
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+    border-left:7px solid #4FC3F7;
+
+    border-radius:15px;
+
+    text-align:left;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.pet-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+.pet-card h3{
+
+    color:#0288D1;
+
+    margin-bottom:10px;
+
+}
+
+
+footer{
+
+    background:#0288D1;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:50px;
+
+}
+
+
+@media(max-width:768px){
+
+    .pet-image{
+
+        width:220px;
+
+    }
+
+    .pet-sub-image{
+
+        width:180px;
+
+    }
+
+}
